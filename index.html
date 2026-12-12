@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wolf Gym — фитнес-клуб в Баку</title>
+<meta name="description" content="Wolf Gym в Баку: силовая зона, кардио, сауна. Абонементы от 8 AZN. Məhəmməd Hadi 465, метро Хэзи Асланова.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@700;900&family=Sofia+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home"><img data-img="logo" alt="" width="44" height="44"><span>WOLF GYM</span></a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="nav" data-t="menu"></button>
+  <nav id="nav">
+    <a href="#about" data-t="navAbout"></a>
+    <a href="#services" data-t="navServices"></a>
+    <a href="#pricing" data-t="navPricing"></a>
+    <a href="#trainers" data-t="navTrainers"></a>
+    <a href="#gallery" data-t="navGallery"></a>
+    <a href="#contacts" data-t="navContacts"></a>
+    <div class="langs" role="group" aria-label="Language">
+      <button type="button" data-lang="az">AZ</button>
+      <button type="button" data-lang="ru">RU</button>
+      <button type="button" data-lang="en">EN</button>
+    </div>
+    <a class="btn" href="#book" data-t="signUp"></a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <img data-img="hall" alt="">
+  <div class="hero-in">
+    <h1><span data-t="h1a"></span> <span data-t="h1b"></span></h1>
+    <p data-t="heroText"></p>
+    <div class="actions">
+      <a class="btn" href="#pricing" data-t="seePlans"></a>
+      <a class="btn line" href="#book" data-t="bookTraining"></a>
+    </div>
+  </div>
+</section>
+<ul class="strip">
+  <li data-t="f1"></li><li data-t="f2"></li><li data-t="f3"></li><li data-t="f4"></li>
+</ul>
+
+<section id="about" class="wrap split">
+  <div>
+    <h2 data-t="aboutH"></h2>
+    <p class="lead" data-t="aboutText"></p>
+    <dl>
+      <dt data-t="z1"></dt><dd data-t="z1t"></dd>
+      <dt data-t="z2"></dt><dd data-t="z2t"></dd>
+      <dt data-t="z3"></dt><dd data-t="z3t"></dd>
+    </dl>
+  </div>
+  <div class="stack">
+    <img data-img="machines" alt="" loading="lazy">
+    <img data-img="lockers" alt="" loading="lazy">
+  </div>
+</section>
+
+<section id="services" class="wrap">
+  <h2 data-t="servicesH"></h2>
+  <p class="lead" data-t="servicesText"></p>
+  <div class="services" id="serviceList"></div>
+</section>
+
+<section id="pricing" class="redband">
+  <div class="wrap">
+    <h2 data-t="pricingH"></h2>
+    <p class="lead" data-t="included"></p>
+    <div class="board" id="plans"></div>
+
+    <form class="match" id="match">
+      <h3 data-t="matchH"></h3>
+      <label><span data-t="q1"></span>
+        <select name="freq"><option value="few" data-t="few"></option><option value="daily" data-t="daily"></option><option value="any" data-t="unsure"></option></select></label>
+      <label><span data-t="q2"></span>
+        <select name="term"><option value="1" data-t="t1"></option><option value="3" data-t="t3"></option><option value="6" data-t="t6"></option><option value="12" data-t="t12"></option></select></label>
+      <label><span data-t="q3"></span>
+        <select name="budget"><option value="50">≤ 50 AZN</option><option value="100" selected>≤ 100 AZN</option><option value="200">≤ 200 AZN</option><option value="10000">200+ AZN</option></select></label>
+      <div id="matchResult" aria-live="polite"></div>
+    </form>
+  </div>
+</section>
+
+<section id="trainers" class="wrap">
+  <h2 data-t="trainersH"></h2>
+  <p class="lead" data-t="trainersText"></p>
+  <div class="trainers" id="trainerList"></div>
+</section>
+
+<section id="gallery" class="wrap">
+  <h2 data-t="galleryH"></h2>
+  <div class="filters" id="filters"></div>
+  <div class="gallery" id="photos"></div>
+</section>
+
+<section id="book" class="wrap split">
+  <div>
+    <h2 data-t="bookH"></h2>
+    <p class="lead" data-t="bookText"></p>
+  </div>
+  <form class="form" id="bookForm">
+    <label><span data-t="name"></span><input name="name" autocomplete="name" required></label>
+    <label><span data-t="phone"></span><input name="phone" type="tel" autocomplete="tel" required></label>
+    <label><span data-t="plan"></span><select name="plan" id="planSelect"></select></label>
+    <label><span data-t="day"></span><input name="day" type="date"></label>
+    <label><span data-t="time"></span><select name="time" id="timeSelect"></select></label>
+    <label><span data-t="comment"></span><textarea name="comment" rows="3"></textarea></label>
+    <button class="btn" data-t="send"></button>
+    <small data-t="privacy"></small>
+  </form>
+</section>
+
+<section id="contacts" class="wrap split">
+  <div>
+    <h2 data-t="contactsH"></h2>
+    <dl>
+      <dt data-t="address"></dt><dd>Məhəmməd Hadi 465, Bakı, Azərbaycan</dd>
+      <dt data-t="landmark"></dt><dd data-t="landmarkText"></dd>
+      <dt data-t="phone"></dt><dd><a href="tel:+994999350101">+994 99 935 01 01</a></dd>
+      <dt data-t="hours"></dt><dd data-t="hoursText"></dd>
+    </dl>
+    <p data-t="openIn"></p>
+    <div class="actions" id="mapLinks"></div>
+  </div>
+  <iframe class="map" title="Wolf Gym map" loading="lazy" src="https://www.google.com/maps?q=M%C9%99h%C9%99mm%C9%99d%20Hadi%20465%2C%20Bak%C4%B1&z=16&output=embed"></iframe>
+</section>
+</main>
+
+<footer class="wrap">
+  <strong>WOLF GYM</strong>
+  <a href="https://www.instagram.com/wolffitness_baku/" target="_blank" rel="noopener">Instagram</a>
+  <a href="https://www.tiktok.com/@wolfgymbaku/" target="_blank" rel="noopener">TikTok</a>
+  <a href="https://wa.me/994999350101" target="_blank" rel="noopener">WhatsApp</a>
+  <span>© WOLF GYM</span>
+</footer>
+
+<dialog id="viewer"><img alt=""><form method="dialog"><button class="btn" data-t="close"></button></form></dialog>
+<script src="script.js"></script>
+</body>
+</html>
